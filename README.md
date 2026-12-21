@@ -30,6 +30,7 @@ yang dipertahankan apa adanya di dalam folder masing masing.
     katalog konektor Muse buatan komunitas.
 19. `muse-auto-approve` — asal repo homieyangg/muse-auto-approve, ekstensi Chrome
     tidak resmi buatan komunitas untuk auto approve kartu izin muse.ai.
+20. `openai-skills` — asal repo openai/skills, repo skill resmi OpenAI untuk Codex.
 
 ## Pengelompokan berdasarkan kegunaan
 
@@ -145,6 +146,20 @@ yang dipertahankan apa adanya di dalam folder masing masing.
    data ke luar, dan tidak ada pembacaan cookie, token, atau password. Risiko
    utama nya adalah melewati cek manual pemilik akun, jadi mode hanya yang
    dipercaya yang disarankan.
+
+### Skill resmi OpenAI untuk Codex
+
+1. `openai-skills` — repo skill resmi OpenAI untuk Codex, berisi 44 file SKILL.md
+   di folder `skills/.system`, `skills/.curated`, dan `skills/.experimental`.
+   Enam skill yang diminta pemilik repo ini adalah `skill-creator` (agent membuat
+   skill sendiri dari kerjaan berulang), `imagegen` (membuat dan mengedit gambar),
+   `speech` (mengubah teks menjadi suara), `playwright` (mengendalikan browser),
+   `hatch-pet` (membuat hewan peliharaan digital bergerak dari foto), dan
+   `define-goal` (mengubah target kabur menjadi target konkret yang terukur).
+   Keterangan jujur: skill ini aslinya dibuat untuk Codex, jadi sebagian perlu
+   diadaptasi dulu sebelum dipakai agent lain seperti Muse, dan sebagian
+   memanggil API OpenAI yang berbayar. Repo asalnya sendiri sudah dinyatakan
+   deprecated oleh OpenAI dan diarahkan ke repo openai/plugins.
 
 ## Catatan
 
