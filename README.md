@@ -24,6 +24,8 @@ yang dipertahankan apa adanya di dalam folder masing masing.
 14. `Concat` — asal repo private 0xposa/Concat, upstream jub0t/Concat.
 15. `opencode-termux` — asal repo private 0xposa/opencode-termux, upstream anomalyco/opencode.
 16. `raphael-discord-bot` — asal repo private 0xposa/raphael-discord-bot, bot Discord Raphael.
+17. `MusangAPI` — asal repo private 0xposa/MusangAPI, upstream Gebang-Studio/MusangAPI,
+    pembuat asli Gebang Studio.
 
 ## Pengelompokan berdasarkan kegunaan
 
@@ -108,6 +110,15 @@ yang dipertahankan apa adanya di dalam folder masing masing.
 2. `raphael-discord-bot` — bot Discord Raphael dengan otak AI, dijalankan sendiri
    dari Termux atau PC. Token bot dan kunci API tidak disimpan di repo, hanya
    sebagai file lokal di perangkat pemiliknya. Ini repo bot, bukan file SKILL.md.
+
+### API dan integrasi Muse
+
+1. `MusangAPI` — GemuseAPI oleh Gebang Studio, pembungkus sesi web muse.ai menjadi
+   API yang kompatibel dengan OpenAI. Cara kerjanya menjalankan Chrome headless,
+   masuk memakai cookie akun muse pemiliknya, lalu mengendalikan halaman web muse
+   lewat Chrome DevTools Protocol. Ini bukan API key resmi Muse dan bukan proyek
+   resmi Meta atau muse.ai, sesuai peringatan di README asalnya. Pemakaian nya
+   menjadi tanggung jawab pemilik akun sesuai ketentuan layanan muse.ai.
 
 ## Catatan
 
