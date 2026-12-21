@@ -1,0 +1,500 @@
+{
+  "extName": {
+    "message": "Auto Approve for Muse"
+  },
+  "extDescription": {
+    "message": "Clicks Allow on muse.ai approval cards so tasks keep running. Trust only what you pick. Unofficial, not affiliated with Meta."
+  },
+  "statusOn": {
+    "message": "On · $1 approved today"
+  },
+  "statusPaused": {
+    "message": "Paused. Nothing gets clicked."
+  },
+  "toggleTitle": {
+    "message": "Turn on or off"
+  },
+  "pendingAlert": {
+    "message": "Waiting for you: $1"
+  },
+  "modeLabel": {
+    "message": "What to allow"
+  },
+  "modeTrusted": {
+    "message": "Trusted only"
+  },
+  "modeAll": {
+    "message": "Everything"
+  },
+  "modeTrustedDesc": {
+    "message": "New sites, actions, and chats ask you first"
+  },
+  "modeAllDesc": {
+    "message": "Allows every website request"
+  },
+  "trustedSites": {
+    "message": "Trusted sites"
+  },
+  "trustedChats": {
+    "message": "Trusted chats"
+  },
+  "recentLog": {
+    "message": "Recent activity"
+  },
+  "todayN": {
+    "message": "$1 today"
+  },
+  "preferAlways": {
+    "message": "Prefer \"Always allow\""
+  },
+  "preferAlwaysDesc": {
+    "message": "muse remembers the site and stops asking"
+  },
+  "rateTitle": {
+    "message": "Finding it useful?"
+  },
+  "rateText": {
+    "message": "A quick review on the Chrome Web Store helps other people find it."
+  },
+  "rateButton": {
+    "message": "★ Leave a review"
+  },
+  "moreSettings": {
+    "message": "Settings"
+  },
+  "more": {
+    "message": "More"
+  },
+  "menuHelp": {
+    "message": "How it works"
+  },
+  "menuIssue": {
+    "message": "Report a problem"
+  },
+  "menuRate": {
+    "message": "Review on the Chrome Web Store"
+  },
+  "menuSource": {
+    "message": "Source code (GitHub)"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "pendingHeader": {
+    "message": "Waiting for you"
+  },
+  "from": {
+    "message": "From $1"
+  },
+  "fromUnknown": {
+    "message": "Unknown chat"
+  },
+  "allowLater": {
+    "message": "From now on, allow:"
+  },
+  "scopeSite": {
+    "message": "This site, from any chat"
+  },
+  "scopeSiteChat": {
+    "message": "This site, only from this chat"
+  },
+  "scopeChat": {
+    "message": "Everything from this chat"
+  },
+  "scopeChatWarn": {
+    "message": "Everything it asks for is allowed, including actions like posting. Checkouts and purchases still ask you"
+  },
+  "scopeOnce": {
+    "message": "Just this once"
+  },
+  "allow": {
+    "message": "Allow"
+  },
+  "notNow": {
+    "message": "Not now"
+  },
+  "pendingEmpty": {
+    "message": "Nothing is waiting for you."
+  },
+  "pendingHint": {
+    "message": "If you answer a card in muse yourself, it disappears from here."
+  },
+  "reasonAction": {
+    "message": "\"Allow everything\" doesn't approve actions like this unless you turn on \"Include actions\" in Settings > General > Advanced. Trust this action here, or enable that switch."
+  },
+  "reasonPurchase": {
+    "message": "Checkout and purchase cards are never approved automatically. Choose \"Just this once\" to allow this one."
+  },
+  "anyChat": {
+    "message": "Any chat"
+  },
+  "onlyChats": {
+    "message": "Only from: $1"
+  },
+  "withSub": {
+    "message": "$1 and subdomains"
+  },
+  "sitePlaceholder": {
+    "message": "Paste a URL or type a site, like x.com"
+  },
+  "includeSub": {
+    "message": "Include subdomains (like mail.google.com)"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "siteInvalid": {
+    "message": "That doesn't look like a site. Try something like x.com."
+  },
+  "siteLimitHint": {
+    "message": "To limit a site to certain chats, use Settings."
+  },
+  "sitesEmpty": {
+    "message": "No trusted sites yet."
+  },
+  "chatsEmpty": {
+    "message": "No trusted chats yet."
+  },
+  "chatAllSites": {
+    "message": "Everything is allowed"
+  },
+  "recentChats": {
+    "message": "Add from your muse chats:"
+  },
+  "recentChatsEmpty": {
+    "message": "Open the chat list in muse once and your side chats will show up here."
+  },
+  "chatWarn": {
+    "message": "A trusted chat gets everything it asks for, including actions like posting (checkouts and purchases still ask you). Only add chats you're sure about."
+  },
+  "logEmpty": {
+    "message": "Nothing here yet."
+  },
+  "clearLog": {
+    "message": "Clear activity"
+  },
+  "resultAllowed": {
+    "message": "Allowed"
+  },
+  "resultPending": {
+    "message": "Waiting"
+  },
+  "resultSkipped": {
+    "message": "Skipped"
+  },
+  "resultHandled": {
+    "message": "Answered in muse"
+  },
+  "justNow": {
+    "message": "just now"
+  },
+  "minutesAgo": {
+    "message": "$1 min ago"
+  },
+  "hoursAgo": {
+    "message": "$1 h ago"
+  },
+  "yesterday": {
+    "message": "Yesterday"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "navSettings": {
+    "message": "Settings"
+  },
+  "navData": {
+    "message": "Data"
+  },
+  "navOther": {
+    "message": "Other"
+  },
+  "navGeneral": {
+    "message": "General"
+  },
+  "navLog": {
+    "message": "Activity"
+  },
+  "navBackup": {
+    "message": "Backup"
+  },
+  "navAbout": {
+    "message": "Help"
+  },
+  "navChangelog": {
+    "message": "Release notes"
+  },
+  "generalLead": {
+    "message": "When the extension should click Allow for you."
+  },
+  "enabledLabel": {
+    "message": "Auto approve"
+  },
+  "enabledDesc": {
+    "message": "Turn off to pause. Nothing gets clicked."
+  },
+  "modeTrustedLong": {
+    "message": "Only what I trust"
+  },
+  "modeTrustedLongDesc": {
+    "message": "New sites, actions, and chats ask you first. Answer once in the popup and it's remembered."
+  },
+  "modeAllLong": {
+    "message": "Allow everything"
+  },
+  "modeAllLongDesc": {
+    "message": "Allows every website request, which skips the human check. Actions like posting need a separate switch under Advanced."
+  },
+  "advanced": {
+    "message": "Advanced"
+  },
+  "openBackground": {
+    "message": "Open requests from other chats"
+  },
+  "openBackgroundDesc": {
+    "message": "Requests from other chats only show a review banner, so the extension clicks Review first."
+  },
+  "language": {
+    "message": "Language"
+  },
+  "languageDesc": {
+    "message": "Follows your browser by default"
+  },
+  "langAuto": {
+    "message": "Browser default"
+  },
+  "sitesLead": {
+    "message": "When Ren opens one of these sites, the extension clicks Allow. You can limit a site to certain chats."
+  },
+  "addSite": {
+    "message": "＋ Add site"
+  },
+  "newSite": {
+    "message": "New site"
+  },
+  "siteLabel": {
+    "message": "Site"
+  },
+  "scopeLabel": {
+    "message": "Allow from"
+  },
+  "onlyTheseChats": {
+    "message": "Only these chats"
+  },
+  "chatPickHint": {
+    "message": "Your muse side chats and chats that showed up recently"
+  },
+  "chatPickEmpty": {
+    "message": "No chats yet. Open the chat list in muse once and they will show up."
+  },
+  "siteStats": {
+    "message": "Allowed $1 times in the last 7 days, most recently $2."
+  },
+  "siteStatsNone": {
+    "message": "Not used in the last 7 days."
+  },
+  "deleteRule": {
+    "message": "Delete"
+  },
+  "create": {
+    "message": "Add"
+  },
+  "chatsLead": {
+    "message": "Everything these chats (usually scheduled tasks) ask for gets allowed. Only add chats you're sure about."
+  },
+  "addChat": {
+    "message": "＋ Add chat"
+  },
+  "newChat": {
+    "message": "New chat"
+  },
+  "chatNameLabel": {
+    "message": "Chat name"
+  },
+  "chatNamePlaceholder": {
+    "message": "Exactly as it appears in muse"
+  },
+  "chatDetailWarn": {
+    "message": "Everything this chat asks for is allowed, including sites it hasn't opened before and actions like posting. Checkouts and purchases still ask you."
+  },
+  "chatRecentSites": {
+    "message": "Sites it asked for recently"
+  },
+  "chatRecentSitesEmpty": {
+    "message": "Nothing recent."
+  },
+  "logLead": {
+    "message": "The last $1 approval cards, stored only on this computer."
+  },
+  "filterAll": {
+    "message": "All"
+  },
+  "colTime": {
+    "message": "Time"
+  },
+  "colSite": {
+    "message": "Site"
+  },
+  "colChat": {
+    "message": "Chat"
+  },
+  "colResult": {
+    "message": "Result"
+  },
+  "backupLead": {
+    "message": "Chrome browsers signed in to the same Google account sync your trusted lists automatically. Use this to move settings to a browser that isn't signed in, like one on a server."
+  },
+  "exportLabel": {
+    "message": "Export settings"
+  },
+  "exportDesc": {
+    "message": "Downloads a file with your mode and trusted sites and chats. Activity isn't included."
+  },
+  "exportBtn": {
+    "message": "Export"
+  },
+  "importLabel": {
+    "message": "Import settings"
+  },
+  "importDesc": {
+    "message": "Pick an exported file. It replaces your current settings."
+  },
+  "importBtn": {
+    "message": "Import"
+  },
+  "importDone": {
+    "message": "Imported $1 sites and $2 chats."
+  },
+  "importFailed": {
+    "message": "Couldn't read settings from that file."
+  },
+  "importConfirm": {
+    "message": "Importing replaces your current settings. Continue?"
+  },
+  "aboutLead": {
+    "message": "Unofficial. Not affiliated with Meta or muse.ai."
+  },
+  "helpDesc": {
+    "message": "The README on GitHub"
+  },
+  "issueDesc": {
+    "message": "Missed a card, clicked the wrong one, or stopped working after a muse update"
+  },
+  "rateDesc": {
+    "message": "Helps other people find it"
+  },
+  "open": {
+    "message": "Open ›"
+  },
+  "welcomeTitle": {
+    "message": "Welcome to Auto Approve for Muse"
+  },
+  "welcomeSub": {
+    "message": "When Ren wants to open a website, muse shows an approval card and waits for you to click Allow. This extension can click it for you."
+  },
+  "welcomeQ": {
+    "message": "How should it work?"
+  },
+  "recommended": {
+    "message": "Recommended"
+  },
+  "welcomeTrustedDesc": {
+    "message": "The first time a new site or chat shows up, it asks you. Answer once and it's allowed automatically after that."
+  },
+  "welcomeAllDesc": {
+    "message": "The easiest option. Every website Ren asks for is allowed. Actions like posting still ask you first."
+  },
+  "start": {
+    "message": "Get started"
+  },
+  "pinHint": {
+    "message": "Click the puzzle icon in the top right of Chrome and pin Auto Approve for Muse. A red number shows up on it when something is waiting for you."
+  },
+  "welcomeFine": {
+    "message": "You can change this anytime from the toolbar icon. Unofficial, not affiliated with Meta or muse.ai."
+  },
+  "subShort": {
+    "message": "Incl. subdomains"
+  },
+  "trustedActions": {
+    "message": "Trusted actions"
+  },
+  "scopeAction": {
+    "message": "This action, from any chat"
+  },
+  "scopeActionChat": {
+    "message": "This action, only from this chat"
+  },
+  "actionsEmpty": {
+    "message": "No trusted actions yet."
+  },
+  "actionsHint": {
+    "message": "When an action card like posting shows up, pick \"This action\" under Waiting for you to add it here."
+  },
+  "actionsLead": {
+    "message": "The extension approves these actions, like posting or sending messages. Actions get added from approval cards when they show up."
+  },
+  "includeActions": {
+    "message": "Include actions in \"Allow everything\""
+  },
+  "includeActionsDesc": {
+    "message": "\"Allow everything\" only approves website requests by default. Posts and messages can't be taken back, so they're only approved when this is on."
+  },
+  "uploadTo": {
+    "message": "Upload to $1"
+  },
+  "uploadToWithSub": {
+    "message": "Upload to $1 and subdomains"
+  },
+  "trust": {
+    "message": "Trust"
+  },
+  "onlyChat": {
+    "message": "Only $1"
+  },
+  "trusted": {
+    "message": "Trusted"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "trustActionNote": {
+    "message": "Saves the permission type only: later cards with the same permission type are approved, whatever their title."
+  },
+  "trustUploadNote": {
+    "message": "Saves the permission type and this site (with or without www) only: later uploads to this site with the same permission type are approved, whatever their title."
+  },
+  "permissionType": {
+    "message": "Permission type: $1"
+  },
+  "permissionTypeUpload": {
+    "message": "Upload to $1 · Permission type: $2"
+  },
+  "permissionTypeUploadWithSub": {
+    "message": "Upload to $1 and subdomains · Permission type: $2"
+  },
+  "unreadableNoticeOne": {
+    "message": "1 approval card could not be read; matched by card text instead."
+  },
+  "unreadableNotice": {
+    "message": "$1 approval cards could not be read; matched by card text instead."
+  },
+  "unreadableReport": {
+    "message": "Report"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "newsTitle": {
+    "message": "What's new in $1"
+  },
+  "newsAll": {
+    "message": "All notes"
+  },
+  "newsItems_1_6": {
+    "message": "Trust cards right from Recent activity\nUndo right after trusting\nFixed extra \"Answered in muse\" log rows"
+  }
+}

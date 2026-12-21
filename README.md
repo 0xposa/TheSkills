@@ -28,6 +28,8 @@ yang dipertahankan apa adanya di dalam folder masing masing.
     pembuat asli Gebang Studio.
 18. `awesome-muse-connectors` — asal repo Anil-matcha/awesome-muse-connectors,
     katalog konektor Muse buatan komunitas.
+19. `muse-auto-approve` — asal repo homieyangg/muse-auto-approve, ekstensi Chrome
+    tidak resmi buatan komunitas untuk auto approve kartu izin muse.ai.
 
 ## Pengelompokan berdasarkan kegunaan
 
@@ -130,6 +132,19 @@ yang dipertahankan apa adanya di dalam folder masing masing.
    dengan keterangan kemampuan, autentikasi, dan izin, plus template workflow
    agent. Skill konektor komunitas berbeda dari konektor bawaan resmi Muse,
    jadi izin dan kematangannya harus ditinjau dulu sebelum dipakai.
+
+### Alat bantu Muse
+
+1. `muse-auto-approve` — ekstensi Chrome tidak resmi buatan komunitas, bukan dari
+   Meta dan tidak terafiliasi dengan Meta. Fungsi nya mengklik Allow pada kartu
+   izin muse.ai secara otomatis supaya tugas tidak berhenti menunggu persetujuan,
+   dengan mode hanya yang dipercaya atau izinkan semua. Kartu checkout dan
+   pembayaran tidak pernah disetujui otomatis apa pun pengaturan nya. Sudah
+   diaudit Uriel pada 2026-12-21 dan bersih dari pencurian data: izin manifest
+   hanya storage, content script hanya jalan di muse.ai, tidak ada pengiriman
+   data ke luar, dan tidak ada pembacaan cookie, token, atau password. Risiko
+   utama nya adalah melewati cek manual pemilik akun, jadi mode hanya yang
+   dipercaya yang disarankan.
 
 ## Catatan
 
