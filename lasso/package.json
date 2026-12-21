@@ -1,0 +1,128 @@
+{
+  "name": "@lasso-ai/cli",
+  "version": "2.1.9",
+  "description": "Select any part of your running app, describe a change, and let AI edit the real source code.",
+  "type": "commonjs",
+  "main": "dist/cli/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/cli/index.d.ts",
+      "default": "./dist/cli/index.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime/index.d.ts",
+      "default": "./dist/runtime/index.js"
+    },
+    "./local-runtime": {
+      "types": "./dist/cli/local-runtime.d.ts",
+      "default": "./dist/cli/local-runtime.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "lasso": "dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "ARCHITECTURE.md",
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "docs/PUBLISHING.md",
+    "docs/local-coding-agents.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "tsx src/cli/index.ts",
+    "build": "npm run build:cli && npm run build:overlay",
+    "build:cli": "tsc -p config/tsconfig.cli.json",
+    "build:overlay": "esbuild src/overlay/index.ts --bundle --outfile=dist/overlay.js",
+    "typecheck": "npm run typecheck:cli && npm run typecheck:overlay",
+    "typecheck:cli": "tsc -p config/tsconfig.cli.json --noEmit",
+    "typecheck:overlay": "tsc -p config/tsconfig.overlay.json --noEmit",
+    "start": "node dist/cli/index.js",
+    "prepublishOnly": "npm run build",
+    "format": "prettier --write .",
+    "deploy": "pnpm build && npm publish --access public",
+    "format:check": "prettier --check .",
+    "test": "node --import tsx --test src/runtime/__tests__/*.test.ts"
+  },
+  "keywords": [
+    "ai",
+    "ai-assisted-development",
+    "anthropic",
+    "claude",
+    "cli",
+    "code-editing",
+    "developer-tools",
+    "dev-tools",
+    "frontend",
+    "hmr",
+    "local-first",
+    "nextjs",
+    "next.js",
+    "overlay",
+    "react",
+    "source-code",
+    "visual-editing",
+    "vite"
+  ],
+  "homepage": "https://lasso.byorello.space",
+  "bugs": {
+    "url": "https://github.com/codewithdripzy/lasso/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codewithdripzy/lasso.git"
+  },
+  "author": {
+    "name": "Bankole Emmanuel",
+    "url": "https://github.com/codewithdripzy"
+  },
+  "license": "ISC",
+  "funding": {
+    "type": "custom",
+    "url": "https://www.buymeacoffee.com/thecodeguyy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@iconify-icons/logos": "^2.0.1",
+    "@iconify-json/logos": "^1.2.14",
+    "@iconify/utils": "^3.1.7",
+    "chalk": "^6.0.0",
+    "commander": "^15.0.0",
+    "http-proxy": "^1.18.1",
+    "open": "^11.0.4",
+    "prompts": "^2.4.2",
+    "socket.io-client": "^4.8.3",
+    "vite": "^7.0.0",
+    "ws": "^8.21.3"
+  },
+  "peerDependencies": {
+    "vite": "^8.3.0"
+  },
+  "peerDependenciesMeta": {
+    "vite": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/http-proxy": "^1.17.17",
+    "@types/node": "^26.6.1",
+    "@types/prompts": "^2.4.9",
+    "@types/ws": "^8.5.13",
+    "esbuild": "^0.24.0",
+    "html2canvas": "^1.4.1",
+    "prettier": "^3.9.8",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
+  },
+  "overrides": {
+    "@lasso-ai/cli": "link:"
+  }
+}

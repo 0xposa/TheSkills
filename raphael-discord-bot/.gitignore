@@ -1,0 +1,5 @@
+token.txt
+api_key.txt
+otak.txt
+*.log
+__pycache__/

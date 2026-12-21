@@ -1,6 +1,7 @@
 # TheSkills
 
-Kumpulan semua skill agent publik dari GitHub 0xposa, dikumpulkan jadi satu repo.
+Kumpulan semua skill agent dari GitHub 0xposa, publik maupun private, dikumpulkan
+jadi satu repo atas perintah pemiliknya.
 Tiap folder adalah hasil clone utuh repo asalnya (isi lengkap, tanpa folder `.git` asal
 supaya tidak jadi submodule), dengan README, LICENSE, dan atribusi pembuat asli
 yang dipertahankan apa adanya di dalam folder masing masing.
@@ -17,6 +18,12 @@ yang dipertahankan apa adanya di dalam folder masing masing.
 8. `CLI-Anything` — asal repo 0xposa/CLI-Anything, upstream HKUDS/CLI-Anything.
 9. `artex-global` — asal repo 0xposa/artex-global, upstream jiwoochris/artex-global.
 10. `muse-discord-chat` — asal repo 0xposa/muse-discord-chat, upstream moccalatte/muse-discord-chat.
+11. `antigravity-memory-bank` — asal repo private 0xposa/antigravity-memory-bank, buatan 0xposa.
+12. `antigravity-switcher` — asal repo private 0xposa/antigravity-switcher, buatan 0xposa.
+13. `lasso` — asal repo private 0xposa/lasso, upstream codewithdripzy/lasso.
+14. `Concat` — asal repo private 0xposa/Concat, upstream jub0t/Concat.
+15. `opencode-termux` — asal repo private 0xposa/opencode-termux, upstream anomalyco/opencode.
+16. `raphael-discord-bot` — asal repo private 0xposa/raphael-discord-bot, bot Discord Raphael.
 
 ## Pengelompokan berdasarkan kegunaan
 
@@ -31,6 +38,9 @@ yang dipertahankan apa adanya di dalam folder masing masing.
 
 1. `Auto-clipper-skill` — memotong video YouTube menjadi klip vertikal 9:16 berpotensi
    viral dengan teks transkrip terbakar di video dan caption posting siap pakai.
+2. `Concat` — editor video desktop Rust dan Slint, pengganti CapCut yang gratis dan
+   open source lintas platform. Skill `run-concat` di `.claude/skills` memandu agent
+   membangun, menjalankan, dan memverifikasi aplikasinya sesudah perubahan kode.
 
 ### Pengembangan aplikasi
 
@@ -45,6 +55,13 @@ yang dipertahankan apa adanya di dalam folder masing masing.
 3. `CLI-Anything` — membuat software jadi agent native lewat CLI harness, dengan
    151 file SKILL.md untuk berbagai software seperti Blender, Audacity, GIMP, dan
    banyak lagi, plus plugin dan katalog CLI Hub.
+4. `lasso` — edit kode visual berbantuan AI untuk source code asli: pilih bagian
+   aplikasi yang sedang jalan, jelaskan perubahan yang diinginkan, lalu Lasso
+   mengubahnya jadi perubahan kode nyata dengan diff yang disetujui dulu. Ada
+   2 file SKILL.md di folder `skills`.
+5. `opencode-termux` — OpenCode, agent coding AI open source, versi yang disiapkan
+   untuk Termux. Skill `effect` di `.opencode/skills` memandu agent bekerja dengan
+   kode TypeScript Effect v4 di repo itu, plus 2 SKILL.md fixture tes.
 
 ### Pencarian
 
@@ -69,12 +86,28 @@ yang dipertahankan apa adanya di dalam folder masing masing.
    global, dengan 3 skill di folder `skills` yaitu api-recon, playwright-cli, dan
    scopesentry. Untuk penggunaan yang sah, defensif, dan deteksi saja.
 
+### Memori dan konteks agent
+
+1. `antigravity-memory-bank` — sistem memori persisten dan pelacakan konteks untuk
+   Google Antigravity. Skill `memory-bank` mengelola memori proyek, kesinambungan
+   sesi, dan konteks aktif supaya identitas, preferensi, dan progres tidak hilang
+   antar sesi tanpa menghabiskan konteks token.
+
+### Manajemen akun Antigravity
+
+1. `antigravity-switcher` — pengelola multi akun dan rotasi otomatis saat limit
+   untuk Google Antigravity CLI (`agy`), dengan 2 file SKILL.md di folder `skills`
+   yaitu antigravity-switcher dan switcher-account.
+
 ### Bot Discord
 
 1. `muse-discord-chat` — gateway bot Discord untuk chat dengan agent Muse pribadi dari
    Discord. Mention bot membuka thread percakapan, balasan di thread diteruskan ke Muse,
    dan Muse menjawab dengan tools, memori, dan file nya. Ada allowlist, secret scan,
    dan self healing. Ini repo gateway bot, bukan file SKILL.md.
+2. `raphael-discord-bot` — bot Discord Raphael dengan otak AI, dijalankan sendiri
+   dari Termux atau PC. Token bot dan kunci API tidak disimpan di repo, hanya
+   sebagai file lokal di perangkat pemiliknya. Ini repo bot, bukan file SKILL.md.
 
 ## Catatan
 
