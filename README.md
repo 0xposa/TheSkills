@@ -26,6 +26,8 @@ yang dipertahankan apa adanya di dalam folder masing masing.
 16. `raphael-discord-bot` — asal repo private 0xposa/raphael-discord-bot, bot Discord Raphael.
 17. `MusangAPI` — asal repo private 0xposa/MusangAPI, upstream Gebang-Studio/MusangAPI,
     pembuat asli Gebang Studio.
+18. `awesome-muse-connectors` — asal repo Anil-matcha/awesome-muse-connectors,
+    katalog konektor Muse buatan komunitas.
 
 ## Pengelompokan berdasarkan kegunaan
 
@@ -119,6 +121,15 @@ yang dipertahankan apa adanya di dalam folder masing masing.
    lewat Chrome DevTools Protocol. Ini bukan API key resmi Muse dan bukan proyek
    resmi Meta atau muse.ai, sesuai peringatan di README asalnya. Pemakaian nya
    menjadi tanggung jawab pemilik akun sesuai ketentuan layanan muse.ai.
+
+### Katalog konektor Muse
+
+1. `awesome-muse-connectors` — katalog integrasi dan skill konektor Muse yang
+   dikelola komunitas, bukan repo resmi Meta dan tidak terafiliasi dengan Meta.
+   Isinya daftar skill konektor komunitas salinan proyek berlisensi MIT, lengkap
+   dengan keterangan kemampuan, autentikasi, dan izin, plus template workflow
+   agent. Skill konektor komunitas berbeda dari konektor bawaan resmi Muse,
+   jadi izin dan kematangannya harus ditinjau dulu sebelum dipakai.
 
 ## Catatan
 
